@@ -1,3 +1,3 @@
-exec:
+exec: main.cpp Dictionary.txt
 	@g++ main.cpp -o main
-	@./main
+	@./main Dictionary.txt
